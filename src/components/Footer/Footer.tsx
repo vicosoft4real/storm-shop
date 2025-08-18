@@ -28,8 +28,8 @@ function Footer() {
                     </div>
                     <div className={`${styles.column}`}>
                         <div className={`${styles.title} ${resStyles('smallTitle', resolution)}`}>Services</div>
-                        <div className={`${styles.subtitle} ${resStyles('smallSubtitle', resolution)}`}><a href='/scripts' style={{color: 'inherit'}}>Scripts</a></div>
-                        <div className={`${styles.subtitle} ${resStyles('smallSubtitle', resolution)}`}><a href='/' style={{color: 'inherit'}}>Subscriptions</a></div>
+                            <div className={`${styles.subtitle} ${resStyles('smallSubtitle', resolution)}`}><a href='/signup' style={{color: 'inherit'}}>Create account</a></div>
+                            <div className={`${styles.subtitle} ${resStyles('smallSubtitle', resolution)}`}><a href='/login' style={{color: 'inherit'}}>Login to account</a></div>
                     </div>
                     {isSmallScreen && isPhone ? <></> :
                         <div className={`${styles.column}`}>
